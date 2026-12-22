@@ -153,10 +153,5 @@ flowchart LR
 - No hay intervalos de confianza ni pruebas de significación.
 - Un siguiente paso natural es comparar los 15 obstáculos con ponderación.
 
-## Cómo ejecutarlo
-
-1. Descarga los datos de 2024 de España e Italia del portal [World Bank Enterprise Surveys](https://www.enterprisesurveys.org/). Requiere registro y aceptar sus condiciones, por lo que los datos no se incluyen aquí.
-2. Abre el notebook en Google Colab y sube `Spain-2024-full-data.dta` e `Italy-2024-full-data.dta`.
-3. Ejecuta todas las celdas. La base de datos, las tablas y los gráficos se guardan en `MyDrive/proyecto_integrador/`.
-
+**Fuentes:** Italy-2024-full-data.dta | Spain-2024-full-data.dta
 **Herramientas:** Python, pandas, NumPy, DuckDB, SQL, Matplotlib y Seaborn.
